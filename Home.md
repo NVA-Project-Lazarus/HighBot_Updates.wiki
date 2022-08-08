@@ -2,7 +2,7 @@
 # Welcome!
 
 _Welcome to the HighBot Documentation and Updates push._
-_**NOTE**: Be aware that this wiki is UnOffcial. We just only update the wiki and doc of the bot._
+_**NOTE**: Be aware that this wiki is Offcial. We just only update the wiki and doc of the bot._
 
 
 # Documentación
