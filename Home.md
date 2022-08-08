@@ -56,9 +56,11 @@ Busca los clips usando **>clips**. Para reproducir uno de los sonidos pon **>cli
 
 _**Comandó: play. Pon música desde YouTube o SoundCloud**_
 
-Reproduce sonido con SoundCloud y YouTube. Para youtube: **>play {Nombre o link de youtube}** y para SoundCloud **>play {link de soundCloud ej: https://soundcloud.com/es/cloud-murmurs-remixed}**
+Reproduce sonido con SoundCloud y YouTube. Para youtube: **>play {Nombre o link de youtube}**.
 
 ![bandicam 2022-08-08 10-43-28-486](https://user-images.githubusercontent.com/96883948/183382037-04fda6c1-b689-42c1-92f1-451309a9e44f.gif)
+
+
 
 # Licencia 
 
