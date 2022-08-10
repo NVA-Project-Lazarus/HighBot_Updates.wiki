@@ -1,6 +1,8 @@
-# Actualización 0.3.9 Información
+# Actualización 0.4.0 Información
 1. Redirígete a [HOME](https://github.com/NVA-Project-Lazarus/HighBot_Updates/wiki) para ver la documentación actualizada.
 2. Redirígete a [LICENCIA](https://github.com/NVA-Project-Lazarus/HighBot_Updates/wiki#licencia) para ver licencia.
+
+3. Se consciente que robar el código de HighBot, puedes entrar en un grave problema por copyright
 
 # Cambios generales
 
